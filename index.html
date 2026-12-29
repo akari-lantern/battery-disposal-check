@@ -1,0 +1,25 @@
+<!doctype html><html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>大掃除の充電池、どこへ？30秒チェック</title>
+<style>body{font-family:sans-serif;max-width:680px;margin:auto;padding:20px;line-height:1.7;background:#fffaf0;color:#222}h1{font-size:1.5rem}button{display:block;width:100%;margin:8px 0;padding:14px;font-size:1rem;border:2px solid #b8860b;border-radius:10px;background:#fff;cursor:pointer;text-align:left}.result{background:#fff;border:2px solid #b8860b;border-radius:10px;padding:16px;margin-top:16px}.warn{color:#b00020;font-weight:bold}small{color:#555}</style></head><body>
+<h1>🪔 大掃除の充電池、どこへ？30秒チェック</h1>
+<p>モバイルバッテリーや充電式電池を、普通のごみに混ぜないための入口です。あてはまる状態を選んでください。</p>
+<button onclick="show('fire')">煙・火花・炎が出ている／激しく熱い</button>
+<button onclick="show('swollen')">膨らんでいる・壊れている・水にぬれた</button>
+<button onclick="show('normal')">異常はない（充電して使う電池・モバイルバッテリー）</button>
+<button onclick="show('dry')">使い切りの乾電池・ボタン電池</button>
+<div id="r" class="result" hidden></div>
+<p><small>最終確認：2026年12月29日。自治体で出し方が異なります。必ずお住まいの市区町村の公式案内を確認してください。このチェックは安全を保証するものではありません。</small></p>
+<h2>出典</h2>
+<ul>
+<li><a href="https://www.env.go.jp/press/press_05588.html">環境省「市町村におけるリチウムイオン電池等の処理状況調査結果（令和７年度実績）」</a>（2026年9月29日公表。火災事故等39,282件、うち消火9,456件。膨張・変形電池を回収する市町村は41.3％）</li>
+<li><a href="https://www.jbrc.com/general/recycle_flow/">JBRC「廃棄方法（回収対象／対象外説明）」</a>（会員企業製で異常のないニカド・ニッケル水素・リチウムイオン電池が対象。端子は透明ビニールテープで絶縁）</li>
+</ul>
+<p><a href="https://akari-lantern.github.io/akari-tools/">あかりの小さな灯りツール集へ</a></p>
+<script>
+const M={
+fire:'<span class="warn">近づかず、身の安全を最優先に。</span>大声で周りに知らせ、離れて119番へ。少量の水をかけないでください。炎が消えても再出火することがあります。',
+swollen:'<span class="warn">店の回収（JBRC）には出せません。</span>普通ごみにも混ぜないでください。まず市区町村の公式案内を確認し、指定の持ち込み先へ。出すまでは燃え移る物と分け、金属鍋など燃えにくい容器に、熱くなる場所を避けて保管を。水や塩水につけないでください。',
+normal:'JBRC会員企業製で種類が分かる電池は、金属端子を透明なビニールテープ（セロテープ不可）で覆い、JBRC協力店・協力自治体へ。モバイルバッテリーは分解せず本体のまま。メーカー不明・対象外のものは市区町村の案内を確認してください。電池が外せない製品は無理に外さないでください。',
+dry:'乾電池・ボタン電池はJBRCの回収対象外です。端子をテープで絶縁し、市区町村の分別案内に従ってください。'};
+function show(k){const r=document.getElementById('r');r.innerHTML=M[k];r.hidden=false;r.scrollIntoView({behavior:'smooth'});}
+</script></body></html>
